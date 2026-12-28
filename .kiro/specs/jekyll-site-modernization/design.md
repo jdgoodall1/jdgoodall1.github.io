@@ -168,7 +168,7 @@ The `_config.yml` contains site-wide settings:
 
 ```yaml
 title: Jon Goodall
-email: jongoodall14@gmail.com
+email: jon@jongoodall.co.uk
 description: Senior Cloud Engineer specializing in DevOps and AWS
 baseurl: ""
 url: "https://jdgoodall1.github.io"

@@ -1,7 +1,7 @@
 # Site settings
 title: Jon Goodall
 name: Jon Goodall
-email: jongoodall14@gmail.com
+email: jon@jongoodall.co.uk
 description: Principal Cloud Engineer @<a href="https://www.logicata.com/" target="_blank">Logicata</a>, specializing in DevOps and AWS
 keywords: "DevOps, Agile, Terraform, Ansible, Hashicorp, Vault, AWS, Jenkins, Cloudformation, AWS Certified, Cloud"
 skills: "Principal Cloud Engineer in Sussex"
@@ -70,7 +70,7 @@ bing_verify: 86AD1A2F130F4DC2271E097B4D65EBBF
 # Jekyll SEO Tag configuration
 author:
   name: Jon Goodall
-  email: jongoodall14@gmail.com
+  email: jon@jongoodall.co.uk
   twitter: jdgoodall1
 
 twitter:

@@ -506,7 +506,7 @@ See [LICENCE](LICENCE) for details.
 
 ## Contact
 
-- **Email**: jongoodall14@gmail.com
+- **Email**: jon@jongoodall.co.uk
 - **LinkedIn**: [jdgoodall1](https://www.linkedin.com/in/jdgoodall1/)
 - **GitHub**: [jdgoodall1](https://github.com/jdgoodall1)
 - **Medium**: [@jdgoodall1](https://medium.com/@jdgoodall1)
